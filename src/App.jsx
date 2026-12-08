@@ -15,7 +15,9 @@ function App() {
   return (
     <main className="max-w-300 mx-auto">
       <Navbar />
-      <Suspense fallback={<p>Data Loading</p>}>
+      <Suspense
+        fallback={<span className="loading loading-ring loading-xl"></span>}
+      >
         <AvailablePlayers playersPromise={playersPromise} />
       </Suspense>
       <SelectedPlayers />
