@@ -1,12 +1,12 @@
-import './App.css'
+import "./App.css";
+import Navbar from "./components/Navbar";
 
 function App() {
-
   return (
-    <>
-     <h1 className="text-4xl bg-purple-500">Hello, world!</h1>
-    </>
-  )
+    <main className="max-w-300 mx-auto">
+      <Navbar />
+    </main>
+  );
 }
 
-export default App
+export default App;
