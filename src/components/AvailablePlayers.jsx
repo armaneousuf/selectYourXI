@@ -5,7 +5,7 @@ export default function AvailablePlayers({ playersPromise }) {
     console.log(players)
   return(
     <div>
-
+        Available players
     </div>
   );
 }

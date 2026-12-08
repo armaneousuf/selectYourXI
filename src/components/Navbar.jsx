@@ -38,7 +38,7 @@ export default function Navbar() {
           </div>
           <ul
             tabIndex={0}
-            className="dropdown-content rounded-box z-10 w-40 p-3 shadow"
+            className="dropdown-content rounded-box z-10 w-40 p-3 shadow bg-white"
           >
             {items}
           </ul>
