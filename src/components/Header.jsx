@@ -14,8 +14,8 @@ export default function Header() {
       <p className="text-lg text-gray-400">Beyond Boundaries Beyond Limits</p>
       <div className="border-2 border-lime-300 rounded-lg p-0.5">
         <button className="cursor-pointer rounded-lg bg-lime-300 px-5 py-2 font-bold text-black">
-        Claim Free Credit
-      </button>
+          Claim Free Credit
+        </button>
       </div>
     </section>
   );
