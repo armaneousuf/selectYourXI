@@ -1,15 +1,23 @@
+import { Suspense } from "react";
 import "./App.css";
 import AvailablePlayers from "./components/AvailablePlayers";
 import Navbar from "./components/Navbar";
 import SelectedPlayers from "./components/SelectedPlayers";
 
+const fetchPlayers = async () => {
+  const response = await fetch("/players.json");
+  return response.json();
+};
 
+const playersPromise = fetchPlayers();
 
 function App() {
   return (
     <main className="max-w-300 mx-auto">
       <Navbar />
-      <AvailablePlayers />
+      <Suspense fallback={<p>Data Loading</p>}>
+        <AvailablePlayers playersPromise={playersPromise} />
+      </Suspense>
       <SelectedPlayers />
     </main>
   );
