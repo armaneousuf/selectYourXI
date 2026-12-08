@@ -1,5 +1,6 @@
-import logo from "../assets/logo.png";
+import logo from "../assets/images/logo.png";
 import Coin from "../assets/svgs/Coins";
+import Hamburger from "../assets/svgs/Hamburger";
 
 const links = ["Home", "Fixture", "Teams", "Schedules"];
 
@@ -33,7 +34,7 @@ export default function Navbar() {
             className="btn btn-ghost"
             aria-label="Open menu"
           >
-            ☰
+            <Hamburger />
           </div>
           <ul
             tabIndex={0}

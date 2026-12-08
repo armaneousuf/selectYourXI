@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "image": "https://i.pravatar.cc/400?img=3",
+    "name": "Kael Dravin",
+    "country": "Veloria",
+    "role": "All-Rounder",
+    "rating": 8.7,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Medium",
+    "price": 1500000
+  },
+  {
+    "id": 2,
+    "image": "https://i.pravatar.cc/400?img=4",
+    "name": "Orin Fasker",
+    "country": "Zentara",
+    "role": "Batsman",
+    "rating": 9.1,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Off-Break",
+    "price": 1750000
+  },
+  {
+    "id": 3,
+    "image": "https://i.pravatar.cc/400?img=7",
+    "name": "Milo Quenby",
+    "country": "Norvasta",
+    "role": "Bowler",
+    "rating": 8.4,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Fast",
+    "price": 1200000
+  },
+  {
+    "id": 4,
+    "image": "https://i.pravatar.cc/400?img=8",
+    "name": "Daxon Reeve",
+    "country": "Calmora",
+    "role": "Wicket-Keeper",
+    "rating": 8.2,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "None",
+    "price": 1100000
+  },
+  {
+    "id": 5,
+    "image": "https://i.pravatar.cc/400?img=17",
+    "name": "Ruvan Holt",
+    "country": "Drakmere",
+    "role": "Bowler",
+    "rating": 8.9,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Fast",
+    "price": 1600000
+  },
+  {
+    "id": 6,
+    "image": "https://i.pravatar.cc/400?img=18",
+    "name": "Soren Vikter",
+    "country": "Elvaria",
+    "role": "All-Rounder",
+    "rating": 8.6,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Fast-Medium",
+    "price": 1450000
+  },
+  {
+    "id": 7,
+    "image": "https://i.pravatar.cc/400?img=50",
+    "name": "Teron Ashby",
+    "country": "Quorland",
+    "role": "Batsman",
+    "rating": 8.0,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Orthodox",
+    "price": 950000
+  },
+  {
+    "id": 8,
+    "image": "https://i.pravatar.cc/400?img=54",
+    "name": "Ilan Merrow",
+    "country": "Sundrova",
+    "role": "Bowler",
+    "rating": 8.3,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Leg-Break",
+    "price": 1050000
+  },
+  {
+    "id": 9,
+    "image": "https://i.pravatar.cc/400?img=55",
+    "name": "Brannic Sol",
+    "country": "Marivonte",
+    "role": "All-Rounder",
+    "rating": 8.8,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Left-Arm-Medium",
+    "price": 1550000
+  },
+  {
+    "id": 10,
+    "image": "https://i.pravatar.cc/400?img=57",
+    "name": "Zeph Calder",
+    "country": "Ostrivia",
+    "role": "Bowler",
+    "rating": 9.0,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Googly",
+    "price": 1650000
+  },
+  {
+    "id": 11,
+    "image": "https://i.pravatar.cc/400?img=61",
+    "name": "Lucan Pryde",
+    "country": "Feronia Isles",
+    "role": "Batsman",
+    "rating": 7.6,
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm-Medium",
+    "price": 700000
+  },
+  {
+    "id": 12,
+    "image": "https://i.pravatar.cc/400?img=65",
+    "name": "Varek Linwood",
+    "country": "Tazmora",
+    "role": "Wicket-Keeper",
+    "rating": 7.8,
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "None",
+    "price": 800000
+  }
+]
