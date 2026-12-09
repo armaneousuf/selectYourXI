@@ -34,7 +34,7 @@ export default function Navbar() {
             className="btn btn-ghost"
             aria-label="Open menu"
           >
-            <Hamburger />
+            <Hamburger className="size-6"/>
           </div>
           <ul
             tabIndex={0}
