@@ -8,7 +8,7 @@ export default function AvailablePlayers({ playersPromise }) {
     <section className="mt-10">
       <div className="flex items-center justify-between p-2 flex-col">
         <div>
-          <p className="text-2xl mb-2">Available Players</p>
+          <p className="text-2xl mb-2">{activeTab === "available" ? "Available Players" : "Selected Players"} {activeTab === "selected" && <span>0/6</span>}</p>
         </div>
         <div className="flex gap-3 rounded-2xl border border-gray-300 p-2 text-xl">
           <button
