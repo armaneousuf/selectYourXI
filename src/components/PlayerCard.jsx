@@ -1,7 +1,6 @@
 import ProfileIcon from "../assets/svgs/ProfileIcon";
 import Flag from "../assets/svgs/Flag";
 export default function PlayerCard({ player }) {
-  console.log(player);
   return (
     <div>
       <div className="p-1.5 mt-2  shadow rounded-xl">
@@ -28,10 +27,10 @@ export default function PlayerCard({ player }) {
             </p>
           </div>
           <div className="mt-2">
-            <p className="flex items-center justify-between">
+            <div className="flex items-center justify-between">
               <p>Rating: </p>
               <p className="font-bold">{player.rating}</p>
-            </p>
+            </div>
             <div className="flex justify-between mt-2">
               <p>{player.battingStyle}</p>
               <p className="text-gray-400">{player.bowlingStyle}</p>

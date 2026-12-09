@@ -11,9 +11,9 @@ export function Flag(props) {
       <path
         fill="none"
         stroke="currentColor"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        stroke-width="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="2"
         d="M4 15c6-3 10 3 16 0V4C14 7 10 1 4 4Zm0 0v6"
       />
     </svg>
