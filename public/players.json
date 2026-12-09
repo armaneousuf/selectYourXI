@@ -8,7 +8,7 @@
     "rating": 8.7,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Right-Arm-Medium",
-    "price": 1500000
+    "price": 1500
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "rating": 9.1,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Off-Break",
-    "price": 1750000
+    "price": 1750
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "rating": 8.4,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Left-Arm-Fast",
-    "price": 1200000
+    "price": 1200
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "rating": 8.2,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "None",
-    "price": 1100000
+    "price": 1100
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "rating": 8.9,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Right-Arm-Fast",
-    "price": 1600000
+    "price": 1600
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "rating": 8.6,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Fast-Medium",
-    "price": 1450000
+    "price": 1450
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "rating": 8.0,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Left-Arm-Orthodox",
-    "price": 950000
+    "price": 9500
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "rating": 8.3,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Leg-Break",
-    "price": 1050000
+    "price": 1050
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "rating": 8.8,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "Left-Arm-Medium",
-    "price": 1550000
+    "price": 1550
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "rating": 9.0,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Googly",
-    "price": 1650000
+    "price": 1650
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "rating": 7.6,
     "battingStyle": "Right-Hand-Bat",
     "bowlingStyle": "Right-Arm-Medium",
-    "price": 700000
+    "price": 7000
   },
   {
     "id": 12,
@@ -129,6 +129,6 @@
     "rating": 7.8,
     "battingStyle": "Left-Hand-Bat",
     "bowlingStyle": "None",
-    "price": 800000
+    "price": 8000
   }
 ]

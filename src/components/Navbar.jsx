@@ -23,7 +23,7 @@ export default function Navbar() {
         <ul className="menu-horizontal hidden gap-6 md:flex">{items}</ul>
 
         <div className="flex items-center gap-1">
-          <span>0</span> coins
+          <span>100000</span> coins
           <Coin />
         </div>
 
