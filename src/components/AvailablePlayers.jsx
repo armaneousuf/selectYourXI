@@ -13,7 +13,7 @@ export default function AvailablePlayers({ playersPromise }) {
           <button className="rounded-xl bg-[#E7FE29] px-5 py-2 cursor-pointer">
             Available
           </button>
-          <button className="rounded-xl px-5 py-2 cursor-pointer">
+          <button className="rounded-xl px-5 py-2 cursor-pointer bg-orange-100">
             Selected <span>0</span>
           </button>
         </div>
