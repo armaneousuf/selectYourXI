@@ -1,4 +1,5 @@
 import { use } from "react";
+import AvailablePlayersCards from "./AvailablePlayersCards";
 
 export default function AvailablePlayers({ playersPromise }) {
   const players = use(playersPromise);
@@ -18,20 +19,7 @@ export default function AvailablePlayers({ playersPromise }) {
       </div>
 
       <div className="border-2 border-teal-700 h-100 mt-5">
-        <div className="card grid grid-cols-3 gap-2">
-        <div className="cards">1</div>
-        <div className="cards">2</div>
-        <div className="cards">3</div>
-        <div className="cards">4</div>
-        <div className="cards">5</div>
-        <div className="cards">6</div>
-        <div className="cards">7</div>
-        <div className="cards">8</div>
-        <div className="cards">9</div>
-        <div className="cards">10</div>
-        <div className="cards">11</div>
-        <div className="cards">12</div>
-        </div>
+        <AvailablePlayersCards />
       </div>
     </section>
   );
