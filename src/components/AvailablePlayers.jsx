@@ -10,10 +10,10 @@ export default function AvailablePlayers({ playersPromise }) {
           <p className="text-2xl mb-2">Available Players</p>
         </div>
         <div className="flex gap-1 rounded-2xl border border-gray-300 p-2 text-xl">
-          <button className="rounded-xl bg-[#E7FE29] px-5 py-2 cursor-pointer">
+          <button className="btn rounded-xl border-none bg-[#E7FE29] px-5 py-2 cursor-pointer">
             Available
           </button>
-          <button className="rounded-xl px-5 py-2 cursor-pointer bg-orange-100">
+          <button className="btn rounded-xl px-5 py-2 cursor-pointer border-none bg-orange-100">
             Selected <span>0</span>
           </button>
         </div>

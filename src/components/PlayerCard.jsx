@@ -37,7 +37,7 @@ export default function PlayerCard({ player }) {
               <p className="text-gray-400">{player.bowlingStyle}</p>
             </div>
             <div className="flex justify-between items-center mt-2">
-              <p>{player.price}</p>
+              <p>${player.price}</p>
               <button className="cursor-pointer rounded-xl border border-gray-300 px-3 py-1 text-gray-400 hover:bg-gray-50">
                 Choose Player
               </button>

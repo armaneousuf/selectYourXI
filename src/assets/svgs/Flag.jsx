@@ -1,4 +1,4 @@
-export function FlagOutline(props) {
+export function Flag(props) {
   return (
     <svg
       {...props}
@@ -7,13 +7,17 @@ export function FlagOutline(props) {
       height="1em"
       viewBox="0 0 24 24"
     >
-      <title>flag-outline</title>
+      <title>flag</title>
       <path
-        fill="currentColor"
-        d="M5 21V4h9l.4 2H20v10h-7l-.4-2H7v7zm9.65-7H18V8h-5.25l-.4-2H7v6h7.25z"
+        fill="none"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        d="M4 15c6-3 10 3 16 0V4C14 7 10 1 4 4Zm0 0v6"
       />
     </svg>
   );
 }
 
-export default FlagOutline;
+export default Flag;
