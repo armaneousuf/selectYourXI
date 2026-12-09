@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "image": "https://i.pravatar.cc/400?img=3",
+    "image": "https://picsum.photos/seed/obj1/400/400",
     "name": "Kael Dravin",
     "country": "Veloria",
     "role": "All-Rounder",
@@ -12,7 +12,7 @@
   },
   {
     "id": 2,
-    "image": "https://i.pravatar.cc/400?img=4",
+    "image": "https://picsum.photos/seed/obj2/400/400",
     "name": "Orin Fasker",
     "country": "Zentara",
     "role": "Batsman",
@@ -23,7 +23,7 @@
   },
   {
     "id": 3,
-    "image": "https://i.pravatar.cc/400?img=7",
+    "image": "https://picsum.photos/seed/obj3/400/400",
     "name": "Milo Quenby",
     "country": "Norvasta",
     "role": "Bowler",
@@ -34,7 +34,7 @@
   },
   {
     "id": 4,
-    "image": "https://i.pravatar.cc/400?img=8",
+    "image": "https://picsum.photos/seed/obj4/400/400",
     "name": "Daxon Reeve",
     "country": "Calmora",
     "role": "Wicket-Keeper",
@@ -45,7 +45,7 @@
   },
   {
     "id": 5,
-    "image": "https://i.pravatar.cc/400?img=17",
+    "image": "https://picsum.photos/seed/obj5/400/400",
     "name": "Ruvan Holt",
     "country": "Drakmere",
     "role": "Bowler",
@@ -56,7 +56,7 @@
   },
   {
     "id": 6,
-    "image": "https://i.pravatar.cc/400?img=18",
+    "image": "https://picsum.photos/seed/obj6/400/400",
     "name": "Soren Vikter",
     "country": "Elvaria",
     "role": "All-Rounder",
@@ -67,7 +67,7 @@
   },
   {
     "id": 7,
-    "image": "https://i.pravatar.cc/400?img=50",
+    "image": "https://picsum.photos/seed/obj7/400/400",
     "name": "Teron Ashby",
     "country": "Quorland",
     "role": "Batsman",
@@ -78,7 +78,7 @@
   },
   {
     "id": 8,
-    "image": "https://i.pravatar.cc/400?img=54",
+    "image": "https://picsum.photos/seed/obj8/400/400",
     "name": "Ilan Merrow",
     "country": "Sundrova",
     "role": "Bowler",
@@ -89,7 +89,7 @@
   },
   {
     "id": 9,
-    "image": "https://i.pravatar.cc/400?img=55",
+    "image": "https://picsum.photos/seed/obj9/400/400",
     "name": "Brannic Sol",
     "country": "Marivonte",
     "role": "All-Rounder",
@@ -100,7 +100,7 @@
   },
   {
     "id": 10,
-    "image": "https://i.pravatar.cc/400?img=57",
+    "image": "https://picsum.photos/seed/obj10/400/400",
     "name": "Zeph Calder",
     "country": "Ostrivia",
     "role": "Bowler",
@@ -111,7 +111,7 @@
   },
   {
     "id": 11,
-    "image": "https://i.pravatar.cc/400?img=61",
+    "image": "https://picsum.photos/seed/obj11/400/400",
     "name": "Lucan Pryde",
     "country": "Feronia Isles",
     "role": "Batsman",
@@ -122,7 +122,7 @@
   },
   {
     "id": 12,
-    "image": "https://i.pravatar.cc/400?img=65",
+    "image": "https://picsum.photos/seed/obj12/400/400",
     "name": "Varek Linwood",
     "country": "Tazmora",
     "role": "Wicket-Keeper",

@@ -1,25 +1,28 @@
 import { use } from "react";
-import AvailablePlayersCards from "./AvailablePlayersCards";
+import PlayerCard from "./PlayerCard";
 
 export default function AvailablePlayers({ playersPromise }) {
   const players = use(playersPromise);
-  console.log(players);
   return (
     <section className="mt-10">
-      <div className="flex items-center justify-between border-2 border-red-500 p-2">
+      <div className="flex items-center justify-between p-2 flex-col">
         <div>
-          <p className="text-2xl ">Available Players</p>
+          <p className="text-2xl mb-2">Available Players</p>
         </div>
-        <div className="text-xl">
-          <button>Available</button> {" "}
-          <button>
+        <div className="flex gap-1 rounded-2xl border border-gray-300 p-2 text-xl">
+          <button className="rounded-xl bg-[#E7FE29] px-5 py-2 cursor-pointer">
+            Available
+          </button>
+          <button className="rounded-xl px-5 py-2 cursor-pointer">
             Selected <span>0</span>
           </button>
         </div>
       </div>
 
-      <div className="border-2 border-teal-700 h-100 mt-5">
-        <AvailablePlayersCards />
+      <div className="grid grid-cols-1 gap-4 p-2 md:grid-cols-2 lg:grid-cols-3 border border-gray-50 rounded">
+        {players.map((player) => (
+          <PlayerCard key={player.id} player={player} />
+        ))}
       </div>
     </section>
   );
