@@ -3,6 +3,7 @@ import "./App.css";
 import AvailablePlayers from "./components/AvailablePlayers";
 import Navbar from "./components/Navbar";
 import Header from "./components/Header";
+import { toast, ToastContainer } from "react-toastify";
 const fetchPlayers = async () => {
   const response = await fetch("/players.json");
   return response.json();
@@ -16,7 +17,11 @@ function App() {
 
   const handleChoosePlayer = (player) => {
     if (player.price > coins) {
-      return alert("You don't have sufficient coins");
+      return toast("You don't have sufficient coins");
+    }
+
+    if(selectedPlayers.length >= 6) {
+      return toast("You can only select 6 players")
     }
     setSelectedPlayers((prev) => [...prev, player]);
     setCoins((prev) => prev - player.price);
@@ -41,6 +46,7 @@ function App() {
           handleRemovePlayers={handleRemovePlayers}
         />
       </Suspense>
+      <ToastContainer />
     </main>
   );
 }

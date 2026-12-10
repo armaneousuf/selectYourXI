@@ -6,7 +6,7 @@ export default function AvailablePlayers({
   playersPromise,
   selectedPlayers,
   handleChoosePlayer,
-  handleRemovePlayers
+  handleRemovePlayers,
 }) {
   const [activeTab, setActiveTab] = useState("available");
   const players = use(playersPromise);
@@ -19,7 +19,9 @@ export default function AvailablePlayers({
               ? "Available Players"
               : "Selected Players"}{" "}
             {activeTab === "selected" && (
-              <span>{selectedPlayers.length}/6</span>
+              <span>
+                {selectedPlayers.length}/6
+              </span>
             )}
           </p>
         </div>
@@ -53,7 +55,10 @@ export default function AvailablePlayers({
       )}
 
       {activeTab === "selected" && (
-        <SelectedPlayers selectedPlayers={selectedPlayers} handleRemovePlayers={handleRemovePlayers}/>
+        <SelectedPlayers
+          selectedPlayers={selectedPlayers}
+          handleRemovePlayers={handleRemovePlayers}
+        />
       )}
     </section>
   );
