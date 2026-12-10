@@ -16,11 +16,11 @@ function App() {
   const [selectedPlayers, setSelectedPlayers] = useState([]);
 
   const handleChoosePlayer = (player) => {
-    if (player.price > coins){
-      return alert("You don't have sufficient coins")
+    if (player.price > coins) {
+      return alert("You don't have sufficient coins");
     }
-    setSelectedPlayers(prev => [...prev, player.id])
-    setCoins(prev => prev - player.price)
+    setSelectedPlayers((prev) => [...prev, player.id]);
+    setCoins((prev) => prev - player.price);
   };
 
   return (
@@ -30,7 +30,11 @@ function App() {
       <Suspense
         fallback={<span className="loading loading-ring loading-xl"></span>}
       >
-        <AvailablePlayers playersPromise={playersPromise} selectedPlayers={selectedPlayers} handleChoosePlayer={handleChoosePlayer} />
+        <AvailablePlayers
+          playersPromise={playersPromise}
+          selectedPlayers={selectedPlayers}
+          handleChoosePlayer={handleChoosePlayer}
+        />
       </Suspense>
       <SelectedPlayers />
     </main>

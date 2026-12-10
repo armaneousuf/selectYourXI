@@ -16,7 +16,9 @@ export default function AvailablePlayers({
             {activeTab === "available"
               ? "Available Players"
               : "Selected Players"}{" "}
-            {activeTab === "selected" && <span>0/6</span>}
+            {activeTab === "selected" && (
+              <span>{selectedPlayers.length}/6</span>
+            )}
           </p>
         </div>
         <div className="flex gap-3 rounded-2xl border border-gray-300 p-2 text-xl">
@@ -30,7 +32,7 @@ export default function AvailablePlayers({
             onClick={() => setActiveTab("selected")}
             className={`btn rounded-xl border-none px-5 py-2 cursor-pointer ${activeTab === "selected" ? "bg-[#E7FE29]" : "bg-gray-200"} `}
           >
-            Selected <span>0</span>
+            Selected <span>{selectedPlayers.length}</span>
           </button>
         </div>
       </div>

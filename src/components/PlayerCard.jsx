@@ -1,6 +1,10 @@
 import ProfileIcon from "../assets/svgs/ProfileIcon";
 import Flag from "../assets/svgs/Flag";
-export default function PlayerCard({ player, handleChoosePlayer, selectedPlayers}) {
+export default function PlayerCard({
+  player,
+  handleChoosePlayer,
+  selectedPlayers,
+}) {
   return (
     <div>
       <div className="p-1.5 mt-2  shadow rounded-xl">
@@ -37,7 +41,13 @@ export default function PlayerCard({ player, handleChoosePlayer, selectedPlayers
             </div>
             <div className="flex justify-between items-center mt-2">
               <p>${player.price}</p>
-              <button onClick={() => handleChoosePlayer(player)} disabled={selectedPlayers} className="cursor-pointer rounded-xl border border-gray-300 px-3 py-1 text-gray-400 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50">Choose player</button>
+              <button
+                onClick={() => handleChoosePlayer(player)}
+                disabled={selectedPlayers}
+                className="cursor-pointer rounded-xl border border-gray-300 px-3 py-1 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                {selectedPlayers ? "Selected" : "Choose player"}
+              </button>
             </div>
           </div>
         </div>

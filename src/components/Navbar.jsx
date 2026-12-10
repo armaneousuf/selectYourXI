@@ -4,7 +4,7 @@ import Hamburger from "../assets/svgs/Hamburger";
 
 const links = ["Home", "Fixture", "Teams", "Schedules"];
 
-export default function Navbar({coins}) {
+export default function Navbar({ coins }) {
   const items = links.map((link) => (
     <li key={link}>
       <a href="#">{link}</a>
@@ -34,7 +34,7 @@ export default function Navbar({coins}) {
             className="btn btn-ghost"
             aria-label="Open menu"
           >
-            <Hamburger className="size-6"/>
+            <Hamburger className="size-6" />
           </div>
           <ul
             tabIndex={0}
