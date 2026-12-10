@@ -22,6 +22,11 @@ function App() {
     setCoins((prev) => prev - player.price);
   };
 
+  const handleRemovePlayers = (player) => {
+    setSelectedPlayers((prev) => prev.filter((selected) => selected.id !== player.id));
+    setCoins((prev) => prev + player.price)
+  };
+
   return (
     <main className="max-w-300 mx-auto">
       <Navbar coins={coins} />
@@ -33,6 +38,7 @@ function App() {
           playersPromise={playersPromise}
           selectedPlayers={selectedPlayers}
           handleChoosePlayer={handleChoosePlayer}
+          handleRemovePlayers={handleRemovePlayers}
         />
       </Suspense>
     </main>
