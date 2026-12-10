@@ -12,7 +12,7 @@ export default function Navbar() {
   ));
 
   return (
-    <nav className="navbar">
+    <nav className="sticky top-4  z-10 rounded-full mx-auto max-w-6xl flex justify-between items-center border border-gray-200 bg-white/80 px-6 py-2 shadow-md backdrop-blur-2xl">
       <div className="flex-1">
         <a href="#">
           <img src={logo} alt="Website logo" className="h-10 w-auto shrink-0" />
