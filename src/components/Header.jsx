@@ -4,7 +4,7 @@ import banner from "../assets/images/banner-main.png";
 export default function Header() {
   return (
     <section
-      className="m-4 flex min-h-100 flex-col items-center justify-center gap-4 rounded-2xl bg-[#030712] bg-cover bg-center bg-no-repeat px-4 py-10 text-center text-white"
+      className="mt-10 flex min-h-100 flex-col items-center justify-center gap-4 rounded bg-[#030712] bg-cover bg-center bg-no-repeat px-4 py-10 text-center text-white"
       style={{ backgroundImage: `url(${bgShadow})` }}
     >
       <img className="w-30" src={banner} alt="Cricket banner logo" />

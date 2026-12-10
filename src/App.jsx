@@ -4,6 +4,8 @@ import AvailablePlayers from "./components/AvailablePlayers";
 import Navbar from "./components/Navbar";
 import Header from "./components/Header";
 import { toast, ToastContainer } from "react-toastify";
+import Newsletter from "./components/Newsletter";
+import Footer from "./components/Footer";
 const fetchPlayers = async () => {
   const response = await fetch("/players.json");
   return response.json();
@@ -46,6 +48,8 @@ function App() {
           handleRemovePlayers={handleRemovePlayers}
         />
       </Suspense>
+      <Newsletter />
+      <Footer />
       <ToastContainer />
     </main>
   );
