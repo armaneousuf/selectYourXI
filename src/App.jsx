@@ -2,7 +2,6 @@ import { Suspense, useState } from "react";
 import "./App.css";
 import AvailablePlayers from "./components/AvailablePlayers";
 import Navbar from "./components/Navbar";
-import SelectedPlayers from "./components/SelectedPlayers";
 import Header from "./components/Header";
 const fetchPlayers = async () => {
   const response = await fetch("/players.json");
@@ -19,7 +18,7 @@ function App() {
     if (player.price > coins) {
       return alert("You don't have sufficient coins");
     }
-    setSelectedPlayers((prev) => [...prev, player.id]);
+    setSelectedPlayers((prev) => [...prev, player]);
     setCoins((prev) => prev - player.price);
   };
 
@@ -36,7 +35,6 @@ function App() {
           handleChoosePlayer={handleChoosePlayer}
         />
       </Suspense>
-      <SelectedPlayers />
     </main>
   );
 }

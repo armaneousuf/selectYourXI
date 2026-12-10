@@ -1,5 +1,6 @@
 import { use, useState } from "react";
 import PlayerCard from "./PlayerCard";
+import SelectedPlayers from "./SelectedPlayers";
 
 export default function AvailablePlayers({
   playersPromise,
@@ -44,75 +45,14 @@ export default function AvailablePlayers({
               key={player.id}
               player={player}
               handleChoosePlayer={handleChoosePlayer}
-              selectedPlayers={selectedPlayers.some((id) => id === player.id)}
+              selectedPlayers={selectedPlayers.some((id) => id === player)}
             />
           ))}
         </div>
       )}
 
       {activeTab === "selected" && (
-        <div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit,
-            sapiente.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque,
-            debitis.
-          </div>
-          <div>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi,
-            cumque.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, sint!
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit,
-            sapiente.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque,
-            debitis.
-          </div>
-          <div>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi,
-            cumque.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, sint!
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit,
-            sapiente.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque,
-            debitis.
-          </div>
-          <div>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi,
-            cumque.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, sint!
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugit,
-            sapiente.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cumque,
-            debitis.
-          </div>
-          <div>
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eligendi,
-            cumque.
-          </div>
-          <div>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, sint!
-          </div>
-        </div>
+        <SelectedPlayers selectedPlayers={selectedPlayers}/>
       )}
     </section>
   );
