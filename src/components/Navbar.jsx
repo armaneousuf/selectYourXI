@@ -5,7 +5,6 @@ import Hamburger from "../assets/svgs/Hamburger";
 const links = ["Home", "Fixture", "Teams", "Schedules"];
 
 export default function Navbar({coins}) {
-  console.log(coins)
   const items = links.map((link) => (
     <li key={link}>
       <a href="#">{link}</a>
