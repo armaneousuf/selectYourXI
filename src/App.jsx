@@ -1,10 +1,9 @@
-import { Suspense } from "react";
+import { Suspense, useState } from "react";
 import "./App.css";
 import AvailablePlayers from "./components/AvailablePlayers";
 import Navbar from "./components/Navbar";
 import SelectedPlayers from "./components/SelectedPlayers";
 import Header from "./components/Header";
-
 const fetchPlayers = async () => {
   const response = await fetch("/players.json");
   return response.json();
@@ -13,14 +12,25 @@ const fetchPlayers = async () => {
 const playersPromise = fetchPlayers();
 
 function App() {
+  const [coins, setCoins] = useState(10000);
+  const [selectedPlayers, setSelectedPlayers] = useState([]);
+
+  const handleChoosePlayer = (player) => {
+    if (player.price > coins){
+      return alert("You don't have sufficient coins")
+    }
+    setSelectedPlayers(prev => [...prev, player.id])
+    setCoins(prev => prev - player.price)
+  };
+
   return (
     <main className="max-w-300 mx-auto">
-      <Navbar />
+      <Navbar coins={coins} />
       <Header />
       <Suspense
         fallback={<span className="loading loading-ring loading-xl"></span>}
       >
-        <AvailablePlayers playersPromise={playersPromise} />
+        <AvailablePlayers playersPromise={playersPromise} selectedPlayers={selectedPlayers} handleChoosePlayer={handleChoosePlayer} />
       </Suspense>
       <SelectedPlayers />
     </main>

@@ -1,8 +1,6 @@
 import ProfileIcon from "../assets/svgs/ProfileIcon";
 import Flag from "../assets/svgs/Flag";
-import { useState } from "react";
 export default function PlayerCard({ player }) {
-  const [isAvailable, setIsAvailable] = useState(true);
   return (
     <div>
       <div className="p-1.5 mt-2  shadow rounded-xl">
@@ -39,13 +37,7 @@ export default function PlayerCard({ player }) {
             </div>
             <div className="flex justify-between items-center mt-2">
               <p>${player.price}</p>
-              <button
-                onClick={() => setIsAvailable((prev) => !prev)}
-                disabled={!isAvailable}
-                className="cursor-pointer rounded-xl border border-gray-300 px-3 py-1 text-gray-400 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50"
-              >
-                {isAvailable ? "Choose Player" : "Selected"}
-              </button>
+              <button className="cursor-pointer rounded-xl border border-gray-300 px-3 py-1 text-gray-400 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-50">Select</button>
             </div>
           </div>
         </div>

@@ -4,7 +4,8 @@ import Hamburger from "../assets/svgs/Hamburger";
 
 const links = ["Home", "Fixture", "Teams", "Schedules"];
 
-export default function Navbar() {
+export default function Navbar({coins}) {
+  console.log(coins)
   const items = links.map((link) => (
     <li key={link}>
       <a href="#">{link}</a>
@@ -23,7 +24,7 @@ export default function Navbar() {
         <ul className="menu-horizontal hidden gap-6 md:flex">{items}</ul>
 
         <div className="flex items-center gap-1">
-          <span>100000</span> coins
+          <span>{coins.toLocaleString()}</span> coins
           <Coin />
         </div>
 

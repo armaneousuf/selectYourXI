@@ -1,7 +1,7 @@
 import { use, useState } from "react";
 import PlayerCard from "./PlayerCard";
 
-export default function AvailablePlayers({ playersPromise }) {
+export default function AvailablePlayers({ playersPromise, selectedPlayers, handleChoosePlayer }) {
   const [activeTab, setActiveTab] = useState("available");
   const players = use(playersPromise);
   return (
@@ -34,7 +34,7 @@ export default function AvailablePlayers({ playersPromise }) {
       {activeTab === "available" && (
         <div className="grid grid-cols-1 gap-4 p-2 md:grid-cols-2 lg:grid-cols-3 border border-gray-50 rounded">
           {players.map((player) => (
-            <PlayerCard key={player.id} player={player} />
+            <PlayerCard key={player.id} player={player} handleChoosePlayer={handleChoosePlayer}/>
           ))}
         </div>
       )}
